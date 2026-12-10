@@ -5,9 +5,6 @@ A beginner-friendly Digital clock using HTML, CSS and JavaScript.
 
 A digital clock that displays the current time and updates automatically in real time.
 
-## Live Demo
-[Click here to view Digital Clock](https://vinitkumar8186.github.io/REAL-TIME-DIGITAL-CLOCK/)
-
 ## Technologies Used
 - HTML
 - CSS
